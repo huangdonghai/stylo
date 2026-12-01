@@ -4031,6 +4031,14 @@ servo_restyle_damage = "rebuild_box"
 affects = "layout"
 keyword = { values = ["auto", "inline-start", "inline-end"] }
 
+[-hutu-note-anchor]
+struct = "box"
+spec = "None (internal)"
+animation_type = "none"
+servo_restyle_damage = "rebuild_box"
+affects = "layout"
+keyword = { values = ["start", "end"] }
+
 [text-rendering]
 struct = "inherited_text"
 spec = "https://svgwg.org/svg2-draft/painting.html#TextRenderingProperty"
